@@ -114,8 +114,7 @@ HTTP Methods @RequestMapping(“”)
 GET  - Get reservations by search criteria<br>
 Gets results based on not-null values of Reservation input<br>
 @GetMapping(“”)
-    public List<Reservation> getReservations(
-@RequestParam Reservation reservation)
+    public List<Reservation> getReservations( Reservation reservation)
 
 Capability to set if approval for resources is required. This can be done in the form of a global boolean of “requiresApproval”. <br>
 If requiresApproval == true, then when a new reservation is created, set “approved” to false. <br>
