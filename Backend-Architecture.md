@@ -18,6 +18,7 @@ _Path of data through the Reservation service:<br>_
  &nbsp; &nbsp; &nbsp; &nbsp;Requests that are directed to the Resource server will start at the Resource controller as mapped, then will be sent to the service layer for processing, the Repository for data access, and finally the database for retrieve information. 
 
  &nbsp; &nbsp; &nbsp; &nbsp;Requests directed to the Reservation Service will follow the same controller to service to repository pattern. However, some reservation requests require information from the resources. This is handled via a Spring Boot Feign, and secured with Hystrix fallbacks.
+
  &nbsp; &nbsp; &nbsp; &nbsp;For example, a request to retrieve a user’s upcoming reservations will be sent first to the Reservation Controller, then the Reservation Service. From there, a method will be called in the Resource Command asking for Resources based on user input. The resource command will then call a method in the resource feign to retrieve that data. If the Resource Service isn’t available, the fallback method provided will run instead. Hystrix monitors the Resource Service and provides functionality for the circuit-breaker design pattern by isolating the feign client and running the fallback method when needed. This is why we need the Resource Command class; Hystrix protects the feign here. If the call to the resource is successful, the calling method in the Reservation Service will receive a list of resources to process as needed. Finally, a response is sent back to the user.
 
 **Gateway Service:**<br>
