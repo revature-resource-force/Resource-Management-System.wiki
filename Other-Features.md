@@ -20,18 +20,18 @@ If there is no token, the routes are displayed as usual.
 It would look better if there was a progress bar or spinner, but we didn't have the time to get that running.
 
 #### User Service : 
-If you are going to change the current user, use the nextCurrentUser(user) method. This will allow components that subscribe to changes in the current user to update. Also, if the user logs out, we use:
-    this.nextCurrentUser(undefined);
+If you are going to change the current user, use the nextCurrentUser(user) method. This will allow components that subscribe to changes in the current user to update. Also, if the user logs out, we use: this.nextCurrentUser(undefined);
 To remove the information about the current user from application session memory. 
 
 
 #### "Remember me" feature.
- 	Remember Me feature added last-minute, so it may have unchecked bugs. <br> 
+ Remember Me feature added last-minute, so it may have unchecked bugs. <br> 
 Problem : This became an issue when we were considering the flow of data when connecting the Google Calendar API. We wanted the users to have a button available after a reservation was created that said "Add to your google calendar". This would change the page to the google login screen, and return a code to the callback URI. However, once a user navigated away from the first implementation of closes the window, they will need to log in again. <br>
 
-	We don't have a User Service, but we have a user controller in the Reservation service so as to not clutter the reservation controller with more methods and so it will be easier to change later.
+We don't have a User Service, but we have a user controller in the Reservation service so as to not clutter the reservation controller with more methods and so it will be easier to change later.
 <br>
-	This feature solves two problems : One, of course, returning users, and also retrieving emails attached to reservations. You can get the user ID from the reservation, then look up the email from the last login table.
+This feature solves two problems : One, of course, returning users, and also retrieving emails attached to reservations. You can get the user ID from the reservation, then look up the email from the last login table.
+Secondly, it allows for the implementation of the google calendar by saving the user who is logged in.
 
 _Flow Of Data_
 Fist Login:
