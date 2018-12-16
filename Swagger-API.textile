@@ -1,6 +1,8 @@
 Swagger : 
 The following is the .yml file that can be used for Swagger documentations. It's posted here in case we are unable to host it on the S3. This document is missing specifications for the USERS endpoints (Slack API).
 
+The CODE SNIPPET markup in the wiki is not working, so please check the source.
+
 `swagger: '2.0'
 info:
   description:
@@ -515,4 +517,5 @@ definitions:
 host: resourcereservations.revature.com
 basePath: /Reservations/1.0.0
 schemes:
- - https`
+ - https
+`
