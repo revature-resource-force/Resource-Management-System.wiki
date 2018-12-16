@@ -1,3 +1,5 @@
+CONCEPT DOCUMENTATION : 
+
 # Path of data flow:
 _Request from the user_
 User → sends HTTP Request →<br>
@@ -47,69 +49,8 @@ _** DTO (Data Transfer Objects)  <br>_
 See: 
 https://lankydanblog.com/2017/03/11/passing-data-transfer-objects-with-get-in-spring-boot/
 
-## Resources:
-<u>Resource Model:</u>
- private int id;
- private ResourceType type, (enum)
- private Campus campus, (class) - has ID and List<Building>
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; [USF, Reston, Arlington, WVU, Cuni]
-private Building building, (class) - has ID and Campus
-    private String name,
-    private boolean enabled,
-            private boolean retired,
-            private LocalDate availableStartDate,
-            private LocalTime reservableAfter,
-            private LocalTime reservableBefore,
-    private List<DayOfWeek> availableDays, (default enum)
-            private boolean hasEthernet,
-            private boolean hasComputer,
-            private int numberOfOutlets,
-            private boolean hasMicrophone,
-
-Resource Controller:
-GET -  Returns list of resources matching a search request. 
-Gets results based on not-null values of ResourceDTO.
-@GetMapping(“”)
-    public List<Resource> findResources(Resource resource)
-
-POST -  Create new resource
-@PostMapping(“”)
-public Resource createResource(@RequestBody Resource resource);
-
-PUT  -  Update Resource 
-@PutMapping(“”)
-public Resource updateResource(@RequestBody Resource resource);
-
-
-GET - Return single resource by Id
-@GetMapping(“/{$resourceId}”)
-    public Resource findResource(@PathVariable int resourceId)
-
-GET - Get list of all campus locations
-@GetMapping(“campus”)
-    public List<Campus> getCampusList();
-
-GET - Get buildings by campus
-@GetMapping(“buildings/{campusId}”)
-    public List<Building> getBuildingsByCampus(@PathVariable int campusId)
-
-
-
-## Reservations:
-Model: <br>
-private Purpose purpose; (enum)<br>
-private LocalDateTime startTime;<br>
-private LocalDateTime endTime;<br>
-private int resourceID;<br>
-@Transient<br>
-private Resource resource;<br>
-private String userEmail;<br>
-private boolean cancelled;<br>
-private boolean approved;
-
-<I> Uses Feign ResourceClient / ResourceCommand </I>
-
-HTTP Methods @RequestMapping(“”)
+Controller mapping : See swagger docs. 
+Specific endpoint explanation:
 
 GET  - Get reservations by search criteria<br>
 Gets results based on not-null values of Reservation input<br>
@@ -134,10 +75,6 @@ Get resources at Location which are allowed to be used for Purpose.<br>
 Get distinct resourceIds from reservations which conflict with the startDateTime or end DateTime submitted.<br>
 Remove those resources from the list<br>
 Return the remaining list.<br>
-
-GET - Get reservation by Id<br>
-    @GetMapping(“{id}”)<br>
-    public Reservation getReservationById(@PathVariable int id);<br>
 
 POST - Create reservation<br>
     @PostMapping(“new”)<br>
