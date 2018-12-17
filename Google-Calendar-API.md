@@ -52,7 +52,7 @@ The authorize() method is used within the buildCalendar() method to parse our en
 
 Finally, our calendar is called for use by the showCalendar() method that is called at the end of our buildCalendar() method.
 
-`@Component
+``@Component
 @Profile(“local”)
 class LocalCalendarService implements CalendarService {
 //Grabs the user’s environment variables
@@ -131,4 +131,4 @@ public static void buildCalendar(){
     	CalendarList feed = client.calendarList().list().execute();
     	
   		}
-}`
+}
