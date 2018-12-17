@@ -51,3 +51,84 @@ The buildCalendar() method will actually gather the calendar from the Google Cal
 The authorize() method is used within the buildCalendar() method to parse our environment variables into a Google client object to check for verification that our application meets and is connected to the correct Google calendar.
 
 Finally, our calendar is called for use by the showCalendar() method that is called at the end of our buildCalendar() method.
+
+@Component
+@Profile(“local”)
+class LocalCalendarService implements CalendarService {
+//Grabs the user’s environment variables
+private static Map<String, String> env = System.getenv();
+  
+	// Stores the client id
+  	private static String client_id = env.get("GOOGLECALENDAR_USER");
+
+	// Stores the client secret
+  	private static String client_secret = env.get("GOOGLECALENDAR_PASSWORD");
+  
+	// Converts the client id and secret into a JSON object
+  	private static String client_secrets = new JSONObject()
+      .put("installed", new JSONObject()
+          .put("client_id", client_id)
+          .put("client_secret", client_secret)).toString();
+  
+	// Converts the JSON Object into an InputStream
+private static InputStream client_json = new ByteArrayInputStream(client_secrets.getBytes());
+	/**
+* Be sure to specify the name of your application. If the application name is {@code null} or
+* blank, the application will log a warning. Suggested format is "MyCompany-ProductName/1.0".
+ 	  */
+  	private static final String APPLICATION_NAME = "";
+
+  	/** Directory to store user credentials. */
+  	private static final java.io.File DATA_STORE_DIR =
+     	 new java.io.File(System.getProperty("user.home"), ".store/calendar");
+
+  	/**
+* Global instance of the {@link DataStoreFactory}. The best practice is to make it a single
+   	* globally shared instance across your application.
+   	*/
+ 	 private static FileDataStoreFactory dataStoreFactory;
+  
+  	/** Global instance of the HTTP transport. */
+  	private static HttpTransport httpTransport;
+
+  	/** Global instance of the JSON factory. */
+private static final JsonFactory JSON_FACTORY = JacksonFactory.getDefaultInstance();
+
+private static com.google.api.services.calendar.Calendar client;
+/** Authorizes the installed application to access user's protected data. */
+  	private static Credential authorize() throws Exception {
+    	// load client secrets
+    	GoogleClientSecrets clientSecrets = GoogleClientSecrets.load(JSON_FACTORY,
+        new InputStreamReader(client_json));
+   
+    	// set up authorization code flow
+    	GoogleAuthorizationCodeFlow flow = new GoogleAuthorizationCodeFlow.Builder(
+        httpTransport, JSON_FACTORY, clientSecrets,
+        Collections.singleton(CalendarScopes.CALENDAR)).setDataStoreFactory(dataStoreFactory)
+        .build();
+    // authorize
+return new AuthorizationCodeInstalledApp(flow, new LocalServerReceiver()).authorize("user");
+  }
+//Builds the Calendar
+public static void buildCalendar(){
+	// initialize the transport
+      httpTransport = GoogleNetHttpTransport.newTrustedTransport();
+
+      // initialize the data store factory
+      dataStoreFactory = new FileDataStoreFactory(DATA_STORE_DIR);
+
+      // authorization
+      Credential credential = authorize();
+
+      // set up global Calendar instance
+      client = new com.google.api.services.calendar.Calendar.Builder(
+          httpTransport, JSON_FACTORY, credential).setApplicationName(APPLICATION_NAME).build();
+      
+      showCalendars();
+}
+	private static void showCalendars() throws IOException {
+    	
+    	CalendarList feed = client.calendarList().list().execute();
+    	
+  		}
+}
