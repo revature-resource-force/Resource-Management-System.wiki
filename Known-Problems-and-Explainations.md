@@ -128,7 +128,7 @@ Front-end
 `
 
 #### E-mail Service: 
-- There is no implementation of documentation for e-mail service, despite the requirement.
+- There is no implementation of documentation for e-mail service. It should not be too complicated. 
 
 #### Feign Client
 We had issues starting up the Feign client. Perhaps it was dependencies, perhaps it was just the implementation. No solution or source of the problem was found or documented. Instead of using a Feign client with Hystrix, the Reservation service communications with the Resource service via RestTemplate. <br>
