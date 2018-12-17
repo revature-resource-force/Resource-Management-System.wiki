@@ -11,8 +11,6 @@ Search functionality is minimal in the implementation due to not understanding Q
 #### Logic:
 Reservation logic is housed in the controller, rather than the service layer. 
 
-Reservation DTO is not used correctly in the "saveReservationsWithDTO." It was implemented to avoid a code smell, but not completed. 
-
 Campuses should probably have their own controller, although they don't need their own micro service.
 
 #### Google Calendar API:
