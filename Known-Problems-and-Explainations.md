@@ -148,6 +148,5 @@ The route guard works mostly as expected, but if you refresh a page while logged
 We had been getting a problem with tests passing. This was caused by the Services not being imported into the test bed of the component. The confirmCreate component still fails the "it should create" test. 
 
 #### Slack API:
-Slack requires the back-end to know the client_id, code, and redirect_URI. The back-end is currently set up for localhost:4200/loading as the callback URI, and no environment variables are set to easily change the location. This will need to be manually updated or replaced with environment variables.
-
-The login token should probably be encrypted.
+The login token should probably be encrypted. 
+Security in general is lacking. All of the endpoints are unsecured. Anyone can access all of the endpoints through postman.
