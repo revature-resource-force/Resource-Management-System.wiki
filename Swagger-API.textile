@@ -1,12 +1,12 @@
 Swagger : 
 The following is the .yml file that can be used for Swagger documentations. It's posted here in case we are unable to host it on the S3. This document is missing specifications for the USERS endpoints (Slack API).
 
-The CODE SNIPPET markup in the wiki is not working, so please check the source.
+The CODE SNIPPET markup in the wiki is not working, so please check the source of this page.
 
 `swagger: '2.0'
 info:
   description:
-    This is Revature's Resource Reservation system. Associates and employees are able to reserve resources such as offices, rooms, and cubicles for various business needs.
+    This is Revature's Resource Reservation system. Associates and employees are ableto reserve resources such as offices, rooms, and cubicles for various business needs.
   version: 1.0.0
   title: Resource Reservation System
   termsOfService: ???
@@ -22,7 +22,7 @@ tags:
 # schemes:
 # - http
 paths:
-  /resources:
+  /rms-resource:
     post:
       tags: 
       - resources
@@ -100,7 +100,7 @@ paths:
               $ref: '#/definitions/Resource'
         401:
           description: Unauthorized request
-  /resources/{idArray}:
+  /rms-resource/{idArray}:
     get:
       tags:
       - resources
@@ -131,7 +131,7 @@ paths:
           description: Unauthorized request
         403:
           description: No results found
-  /resources/campuses:
+  /rms-resource/campuses:
     get:
       tags: 
       - resources
@@ -171,7 +171,31 @@ paths:
               $ref: '#/definitions/Campus'
         401:
           description: Unauthorized request
-  /resources/buildings/{id}:
+  /rms-resource/campuses/{id}:
+    get:
+      tags: 
+      - resources
+      summary: Get all resources at a campus
+      description: Retrieve resoruces by campus. ** Note - This endpoint is 'campus/id' now, but it really should be plural (campuses/id)
+      operationId: getResourcesByCampus
+      produces:
+      - application/json
+      parameters:
+      - name: id
+        in: path
+        description: IDs of campus at which we want resourceresource to be fetched
+        required: true
+        type: integer
+      responses:
+        200:
+          description: Successful operation
+          schema:
+            type: array
+            items:
+              $ref: '#/definitions/Resource'
+        401:
+          description: Unauthorized request
+  /rms-resource/buildings/{id}:
     get:
       tags: 
       - resources
@@ -194,7 +218,7 @@ paths:
               $ref: '#/definitions/Building'
         401:
           description: Unauthorized request
-  /resources/buildings:
+  /rms-resource/buildings:
     post:
       tags: 
       - resources
@@ -219,7 +243,7 @@ paths:
         401:
           description: Unauthorized request
 
-  /reservations:
+  /rms-reservation:
     post:
       tags:
       - reservations
@@ -270,7 +294,7 @@ paths:
           description: Authentication required
         400:
           description: Invalid request
-  /reservations/{id}:
+  /rms-reservation/{id}:
     get:
       tags:
       - reservations
@@ -295,7 +319,7 @@ paths:
           description: Authentication required
         400:
           description: Invalid request
-  /reservations/available:
+  /rms-reservation/available:
     get:
       tags:
       - resources
@@ -324,6 +348,11 @@ paths:
         in: query
         required: false
         type: integer
+      - name: purpose
+        in: query
+        required: true
+        type: string
+        enum: [INTERVIEW, PANEL]
       responses:
         200:
           description: successful operation
@@ -336,8 +365,8 @@ paths:
         400:
           description: Invalid request
 
-  /reservations/cancel:
-    put:
+  /rms-reservation/cancel:
+    post:
       tags:
       - reservations
       summary: Cancel existing reservation
@@ -355,7 +384,7 @@ paths:
           description: Authentication required
         404:
           description: Reservation not found
-  /reservations/users:
+  /rms-reservation/users:
     get:
       tags:
       - reservations
@@ -380,7 +409,7 @@ paths:
           description: Invalid input
         401:
           description: Authentication required
-  /reservations/authentication:
+  /rms-reservation/authentication:
     get:
       tags:
       - reservations
@@ -512,10 +541,8 @@ definitions:
       campusId:
         type: integer
         
-# Added by API Auto Mocking Plugin
-######## To be updated:
-host: resourcereservations.revature.com
-basePath: /Reservations/1.0.0
+ host: mitchell-rms-1500652919.us-west-1.elb.amazonaws.com
+ basePath: /
 schemes:
  - https
 `
