@@ -135,6 +135,11 @@ Ideally, we should have a feign client that is protected using Hystrix circuit b
 #### Available resources:
  Neither the front end nor the back-end currently check that the user requested a date in the past when searching for available resources or confirming the creating of new reservations.
 
+#### My Reservations page 
+ The front end "My Reservation" page does not have a way to handle cancelled reservations. Originally, the back-end was suppose to not return cancelled reservations when the request to users?id={userId} is made. However, it still returns all upcoming reservations. Further, there may be an error in that it displays old reservations rather that only upcoming ones.
+
+Finally, it might not even be possible to distinguish between upcoming or all reservations by a user. The backend was supposed to be able to, but I don't think that parameter works.
+
 #### Active route
 The route guard works mostly as expected, but if you refresh a page while logged in, you will be routed back to the associate home page. This is because the check function located on user service routes the user to error if they are not logged in (and they technically are not logged in when the page first loads). Then when the app.component.ts file is notified a user is logged it, it opens up the app-router, which is now on the error page, and the error page then checks if the user is logged in. If the user is logged it, they are sent to the home page. If they are not logged in, they are shown the app-login component (in the error.html), which on initialization routes logged in users to the home page.
 
