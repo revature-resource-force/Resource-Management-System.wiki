@@ -13,5 +13,5 @@ Video of a more compact presentation by Simon Bennett. Covers the same content a
 ***
 
 ## Other Resources
-[OWASP Top 10](link goes here lol)
-Document detailing the top 10 vulnerabilities as determined by data gathered by OWASP. Lists the vulnerabilities with varying metrics measuring the prevalence, exploitability, detectability, and potential technical impact of the vulnerability and the attacks targeting it. Includes detailed overviews of the common causes for these vulnerabilities, attack vectors, and strategies to counter them.
+* [OWASP Top Ten](https://github.com/1809-Spark-usf/Resource-Management-System/wiki/OWASP#owasp-top-ten)
+    * Document compiled and published by OWASP ranking the most critical security vulnerabilities.
