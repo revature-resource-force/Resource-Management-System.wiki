@@ -1,5 +1,5 @@
 ## Scans and tools
-### Spider
+### Spider / Passive Scan
 The basic ZAP spider passively crawls a target site and looks into links to detect possible requests and expected responses. It's quite simple in execution and cannot interact with the page's JavaScript at all, but is quite fast.
 
 ### AJAX Spider
@@ -9,10 +9,18 @@ A more advanced spider that properly works with JavaScript. It will crawl throug
 A thorough scan that, unlike spiders, will actively attack the site. Though highly effective at finding most vulnerabilities, it takes quite long to complete and is unsafe. Due to its length, it's not usually automated and is instead a post-deployment tool. It's recommended to run a scan on fixed intervals (eg. weekly) to check the application remains up-to-date in it's security. Due to its unsafe nature, this scan should not be run on any important branches or live services, make sure you are operating in a safe environment before running an active scan.
 
 ### Baseline Scan
-The most basic scan available, frequently used in CI pipelines for it's quick execution. It's nothing more than the basic spider ran on a specific Docker image, with a strict time limit. This time limit is 1 minute by default.
+The Baseline Scan is a scripted scan bundled within a Docker image. It is intended to be a quick and easy to integrate into CI/CD pipelines. The baseline scan will run a time limited spider scan and will record the results of the resulting passive scan. The spidering time is configurable, but defaults to 1 minute.
+
+Note that use of Baseline Scan requires Docker as a dependency.
+
+* https://github.com/zaproxy/zaproxy/wiki/ZAP-Baseline-Scan
 
 ### Full Scan
-The most involved scan available in ZAP. It will submit the target Docker image to the full scan suite, performing a basic spider scan, AJAX spider scan, and an active scan. The same precautions as Active Scan still apply. Due to it's extreme run time, it's not recommended to be used in a CI pipeline.
+The Full Scan is a scripted scan bundled within a Docker image. It will submit the target Docker image to the full scan suite, performing a basic spider scan, AJAX spider scan, and an active scan. The same precautions as Active Scan still apply. Due to it's extreme run time, it's not recommended to be used in a CI pipeline.
+
+Note that use of Full Scan requires Docker as a dependency.
+
+* https://github.com/zaproxy/zaproxy/wiki/ZAP-Full-Scan
 
 ## Related Plugins
 ### Jenkins
