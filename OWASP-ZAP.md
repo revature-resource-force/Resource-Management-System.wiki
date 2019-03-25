@@ -13,6 +13,7 @@ Project leader of OWASP Zap and member of the Mozilla security team. Due to low 
         * [(30:00)](https://www.youtube.com/watch?v=o_JZRgQMF4Q&t=30m0s) Exploring the application.
 * [Automating OWASP ZAP](https://www.youtube.com/watch?v=3vVnMh6AUkk)
     * Video of a more compact presentation by Simon Bennett. Covers the same content as the other video above, but goes into further detail with code samples and demos. More precise view of the tool.
+    * Timestamps of note:
         * [(11:00)](https://www.youtube.com/watch?v=o_JZRgQMF4Q&t=11m0s) Baseline Scan discussion.
         * [(13:00)](https://www.youtube.com/watch?v=o_JZRgQMF4Q&t=13m0s) Baseline Scan demo.
         * [(20:25)](https://www.youtube.com/watch?v=o_JZRgQMF4Q&t=20m25s) Full Scan.
