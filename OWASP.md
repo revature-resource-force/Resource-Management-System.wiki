@@ -8,6 +8,7 @@ As a community driven project, all materials produced and published by OWASP are
 **OWASP Zed Attack Proxy** (or ZAP) is a free security tool that can be used to perform both automatic and manual penetration testing.
 
 > [Link to the OWASP ZAP page on this wiki](https://github.com/1809-Spark-usf/Resource-Management-System/wiki/OWASP-ZAP)
+
 > [Link to the official OWASP ZAP page](https://www.owasp.org/index.php/OWASP_Zed_Attack_Proxy_Project)
 
 ## OWASP Top Ten
