@@ -58,7 +58,7 @@ Project leader of OWASP Zap and member of the Mozilla security team. Due to low 
         * [(31:10)](https://www.youtube.com/watch?v=o_JZRgQMF4Q&t=31m10s) Exploring the application.
         * [(33:00)](https://www.youtube.com/watch?v=o_JZRgQMF4Q&t=33m0s) Spider API demo.
         * [(49:40)](https://www.youtube.com/watch?v=o_JZRgQMF4Q&t=49m40s) Authentication.
-* [Simon Bennetts - OWASP ZAP Advanced Features](https://www.youtube.com/watch?v=SmY8D8VTWdI)
+* [Simon Bennetts - OWASP ZAP Advanced Features](https://www.youtube.com/watch?v=SmY8D8VTWdI) (2014)
     * Video detailing some of the more advanced tools and features used by ZAP. It includes several live demos showing how to use these tools. Video is from 2014, so some variation with the current version of ZAP should be expected.
         * [(7:00)](https://www.youtube.com/watch?v=SmY8D8VTWdI&t=7m0s) Contexts overview.
         * [(9:55)](https://www.youtube.com/watch?v=SmY8D8VTWdI&t=9m55s) Basic authentication with contexts.
