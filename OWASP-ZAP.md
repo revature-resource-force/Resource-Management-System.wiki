@@ -58,6 +58,16 @@ Project leader of OWASP Zap and member of the Mozilla security team. Due to low 
         * [(31:10)](https://www.youtube.com/watch?v=o_JZRgQMF4Q&t=31m10s) Exploring the application.
         * [(33:00)](https://www.youtube.com/watch?v=o_JZRgQMF4Q&t=33m0s) Spider API demo.
         * [(49:40)](https://www.youtube.com/watch?v=o_JZRgQMF4Q&t=49m40s) Authentication.
+* [Simon Bennetts - OWASP ZAP Advanced Features](https://www.youtube.com/watch?v=SmY8D8VTWdI)
+    * Video detailing some of the more advanced tools and features used by ZAP. It includes several live demos showing how to use these tools. Video is from 2014, so some variation with the current version of ZAP should be expected.
+        * [(7:00)](https://www.youtube.com/watch?v=SmY8D8VTWdI&t=7m0s) Contexts overview.
+        * [(9:55)](https://www.youtube.com/watch?v=SmY8D8VTWdI&t=9m55s) Basic authentication with contexts.
+        * [(14:00)](https://www.youtube.com/watch?v=SmY8D8VTWdI&t=14m0s) Contexts and single-page applications.
+        * [(16:40)](https://www.youtube.com/watch?v=SmY8D8VTWdI&t=16m40s) Advanced scanning.
+        * [(22:16)](https://www.youtube.com/watch?v=SmY8D8VTWdI&t=22m16s) Scripting overview.
+        * [(25:48)](https://www.youtube.com/watch?v=SmY8D8VTWdI&t=25m48s) Authentication scripting.
+        * [(28:05)](https://www.youtube.com/watch?v=SmY8D8VTWdI&t=28m05s) Zest scripting.
+        * [(37:30)](https://www.youtube.com/watch?v=SmY8D8VTWdI&t=37m30s) Plug n Hack
 
 ## Related Information
 * OWASP Top Ten
