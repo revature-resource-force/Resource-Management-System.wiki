@@ -14,6 +14,17 @@ The most basic scan available, frequently used in CI pipelines for it's quick ex
 ### Full Scan
 The most involved scan available in ZAP. It will submit the target Docker image to the full scan suite, performing a basic spider scan, AJAX spider scan, and an active scan. The same precautions as Active Scan still apply. Due to it's extreme run time, it's not recommended to be used in a CI pipeline.
 
+## Related Plugins
+### Jenkins
+OWASP ZAP provides an official plugin for integration with Jenkins CD Pipeline.
+* https://plugins.jenkins.io/zap
+
+### SonarQube
+There is a third-party plugin for SonarQube that adds support for importing ZAP generated reports.
+* https://github.com/Coveros/zap-sonar-plugin
+
+**It is important to note that this plugin is not supported by SonarCloud.**
+
 ***
 
 ## Simon Bennett
