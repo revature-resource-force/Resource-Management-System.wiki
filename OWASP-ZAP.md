@@ -1,3 +1,6 @@
+## ZAP
+ZAP is an open-source security tool for finding security vulnerabilities through penetration testing. It's built to be accessible by beginners while also having extensive tools for the more experienced. While its passive scans are safe to run, the more thorough active scans will actively attack the application; **do not include sites you have no permission to attack in the context of your scans**. [This site](webscantest.com) is built with established security vulnerabilities and is a good sandbox to run scans in and get used to utilizing ZAP.
+
 ## Scans and tools
 ### Spider / Passive Scan
 The basic ZAP spider passively crawls a target site and looks into links to detect possible requests and expected responses. It's quite simple in execution and cannot interact with the page's JavaScript at all, but is quite fast.
