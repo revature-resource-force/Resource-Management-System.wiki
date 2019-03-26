@@ -42,12 +42,28 @@ There is a third-party plugin for SonarQube that adds support for importing ZAP 
 
 ***
 
-## Simon Bennett
-Project leader of OWASP Zap and member of the Mozilla security team. Due to low degree of official documentation, Simon is a highly valued source and any response by him to questions posted on the OWASP boards or other sources are the best we can usually get. 
+## Authentication
+Authentication is an important and often difficult step of penetration testing; without proper authentication set up, a scan cannot access the deeper functionality of the application, nor the exchange of sensitive user data. ZAP was designed to handle the basic forms of authentication and it has extensive script compatibility to handle the more complex methods. Authentication is tied to a specific context along with some regular expression that ZAP will look for in responses to verify if it's logged in or not; the clearer this information, the better. 
+
+There are two main ways to handle authentication. The first is to set it up through ZAP using the methods listed below. If properly configured, ZAP will be able to detect when it's logged out and rectify it immediately; it will also allow ZAP to have a wide variety of user profiles that it can use to scan, granting it a wider source to test. However, the setting up is not only poorly documented, but may be outright impossible for certain methods of authentication; third party authentication is specially problematic as it involves navigating to outside sources that we have no permission to attack. 
+
+Another way is to authenticate outside of ZAP, then transition into using ZAP to test the application with this established user session. Though this may be the more appropriate way to handle the problematic third party authentication, it has its issues as well: ZAP's scanning will naturally explore the function to log out, which will cause it to lose its session and locking itself out of the application. Though we don't have the functionality to specify when to logout, we can exclude this function entirely from the context, which will allow ZAP to perform a thorough scan without the risk of losing the session mid-way. However, this also means that ZAP will not be able to test the logout function itself for any potential vulnerabilities. To properly and thoroughly scan this application, it may require extensive configuration or the use of other software in tandem with ZAP.
+
+### Manual Authentication
+With this rather poorly documented authentication, ZAP will authenticate itself into the application by using an established active session. Sessions can be managed through the HTTP Session Management tools built into ZAP, which is pre-programmed to recognize and store the common tokens used (such as JSessionId) as well as cookies. However, it doesn't seem to work properly and may require either further setting up, or for the request-response exchanges to be more informative about the session tokens/data. Provided you can authenticate through a proxied browser and get a working session, ZAP should be able to latch onto it and do its scanning. For automation, this may require a login script outside of ZAP.
+
+### Form-Based Authentication
+The most thoroughly documented form of authentication available in ZAP. It deals with the basic form-based authentication where a username and password combination is entered into fields and sent over to the back-end to authenticate. You can define users within a context with their own username and passwords and switch between them with ease, allowing to scan various user scopes. Refer to the video section for a plethora of live demos of this authentication in action.
+
+### Script-Based Authentication
+ZAP has extensive script integration and allows for their use in authenticating a user. It allows for multiple common scripting languages (such as JavaScript), but it prefers Zest, a scripting language created by Mozilla for the express purpose of security testing. Zest is highly UI-based, allowing users to easily generate complex scripts without necessarily knowing the language. A user can "record a Zest script", essentially having ZAP monitor their activity through a proxied browser and generate a script that follows their actions. Be mindful that most of the requests sent during a script recording are consequences of previous requests and not necessary to include in the script, one should review the generated script and trim it down to the essentials. 
+
+ZAP scripts have proven to be quite problematic and will frequently freeze the application for extended periods of time while doing seemingly menial tasks. Great care should be taken to keep scripts as concise as possible. This may make scripting through ZAP unfeasible in the long-term. 
 
 ***
 
 ## Video Resources
+
 * [Security Testing with OWASP ZAP in CI/CD - Simon Bennetts - Codemotion Amsterdam 2017](https://www.youtube.com/watch?v=o_JZRgQMF4Q)
     * Video of a conference given by Simon Bennett. Covers the basics of what it is, what it's capable of, and common uses. Broader view of the tool.
     * Timestamps of note:
@@ -75,6 +91,8 @@ Project leader of OWASP Zap and member of the Mozilla security team. Due to low 
         * [(25:48)](https://www.youtube.com/watch?v=SmY8D8VTWdI&t=25m48s) Authentication scripting.
         * [(28:05)](https://www.youtube.com/watch?v=SmY8D8VTWdI&t=28m05s) Zest scripting.
         * [(37:30)](https://www.youtube.com/watch?v=SmY8D8VTWdI&t=37m30s) Plug n Hack
+### Simon Bennett
+Project leader of OWASP Zap and member of the Mozilla security team. Due to low degree of official documentation, Simon is a highly valued source and any response by him to questions posted on the OWASP boards or other sources are the best we can usually get. 
 
 ## Related Information
 * OWASP Top Ten
