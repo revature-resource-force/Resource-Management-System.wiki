@@ -30,10 +30,13 @@
   * ### Register -> Depends on ConfigServer and EmailService
     * RegisterController
   * ### Email -> Depends on ConfigServer
-    * EmailModel
+    * EmailTemplates
       * Verification 
       * Cancellation
       * Confirmation
+      * **sendEmail** -> Method that makes an email with the param and uses AWS email service to send the created email object.
+      * **sendTemplatedEmail** -> Method that sends templated email with the template data and uses AWS email service to send the templated email object.
+
   * ### Reminder -> Depends on ConfigServer
     * EmailReminderController
       * newReminder
