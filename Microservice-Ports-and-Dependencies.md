@@ -1,4 +1,4 @@
-This page is dedicated to mapping out which microservices depend on each other, and where their various configuration files are located.
+***This page is dedicated to mapping out which microservices depend on each other, and where their various configuration files are located.***
 
 All microservices need config to be up first
 config: port 8888
