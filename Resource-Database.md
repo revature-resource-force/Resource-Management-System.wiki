@@ -3,4 +3,4 @@
 * buildings -> Buildings within the campuses *Values: (id, name, campus_id)
 * resources -> Rooms available in the buildings *Values: (id, type, building_id, name, disabled, inactive, retired, available_start_date, reservable_after, reservable_before, has_computer, number_of_outlets, has_microphone, has_ethernet)
 
-**We think the database exists locally and is run on H2 on startup.**
+_**We think the database exists locally and is run on H2 on startup.**_
