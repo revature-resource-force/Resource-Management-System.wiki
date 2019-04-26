@@ -1,6 +1,6 @@
 ## Front-End
   * ### Components
-    * Login Component
+    * Login Component 
     * Error Component
     * Success Component
     * Search Component
@@ -19,8 +19,14 @@
     * Reservation Service
 ## Middle-End (Microservices)
   * ### Login -> Depends on ConfigServer
-    * AdminController 
-    * LoginController
+    * **AdminController** -> Creates new Admin via AdminSerivce that uses info from an AdminDTO in requestbody.
+    * **LoginController** -> Returns relevant Admin that matches login, null if no match.
+    * **AdminDTO** -> Admin Bean, not persisted
+    * **AdminModel** -> Persisted Admin Bean, mapped to database in 'admin' table.
+    * **AdminRepository** -> Interface, provides getAdminByUsername.
+    * **AdminService** -> Autowired to AdminRepository, allows for saving/fetching data to/from database.
+    * **AuthenticationService** -> Uses AdminService to check if userlogin is valid.
+    * **RfAdminLoginServiceApplication** -> Main Driver
   * ### Register -> Depends on ConfigServer and EmailService
     * RegisterController
   * ### Email -> Depends on ConfigServer
