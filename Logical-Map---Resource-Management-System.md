@@ -34,6 +34,7 @@
       * Verification 
       * Cancellation
       * Confirmation
+    * Methods
       * **sendEmail** -> Method that makes an email with the param and uses AWS email service to send the created email object.
       * **sendTemplatedEmail** -> Method that sends templated email with the template data and uses AWS email service to send the templated email object.
 
