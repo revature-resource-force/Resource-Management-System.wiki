@@ -28,7 +28,13 @@
     * **AuthenticationService** -> Uses AdminService to check if userlogin is valid.
     * **RfAdminLoginServiceApplication** -> Main Driver
   * ### Register -> Depends on ConfigServer and EmailService
-    * RegisterController
+    * RegisterController -> Verifies email after clicking on confirm link and stores approved admin in database
+    * AdminDTO -> A Bean, does not persist
+    * AdminModel -> Mapped Spring Bean
+    * VerificationEmail -> Java Bean, not persisted, Format/values for email
+    * AdminRepository -> Database queries, updates admin status to "approved"
+    * AdminService -> Sets/Gets, Approves account, and persists an Admin when verified.
+    * RegistrationService -> Email URI + Registration URI and enviornment variables. Registers and validates, sends confirmation email. Unique User ID for verification code
   * ### Email -> Depends on ConfigServer
     * EmailTemplates
       * Verification 
