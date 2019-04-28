@@ -15,7 +15,7 @@ The purpose of this application is to facilitate the rental of various resources
    * This will clone this repo and all the modules as well.
    
   ## Environment
-  A list of required environment variables, and their purpose has its own page here  
+  A list of required environment variables, and their purpose has its own page Environment Variables  
  
   ## Startup Order For Micro Services
   Must start the infrastructure microservices first and in this order:
