@@ -14,7 +14,7 @@ The purpose of this application is to facilitate the rental of various resources
 1. `meta git clone https://github.com/1809-Spark-usf/Resource-Management-System.git`
    * This will clone this repo and all the modules as well.
 
-2. you will need to register the application with your teams slack channel. First go to `https://api.slack.com/`
+2. you will need to register the application with your teams slack channel. First go to [here](https://api.slack.com/)
 
 3. next hit create app
 
@@ -38,7 +38,9 @@ The purpose of this application is to facilitate the rental of various resources
 
 13. REFORCE_WEBCLIENT_URL will be http://localhost:4200 if you are serving the app out of VSCode.
 
-14. Next find your local copy of this file
+14. Next find your local copy of this [file](https://github.com/revature-resource-force/rms-webclient/blob/cloud-dev/src/environments/environment.ts) replace all of the fields with the ones you just obtained from slack.
+
+15. Now you should be able to sign in with slack on the web page. EACH PERSON WHO WANTS TO USE THE FRONT END OF THE SITE MUST FOLLOW THESE STEPS. Basically this app is only set up to be used by one person for the demo.
 
    
   ## Environment
