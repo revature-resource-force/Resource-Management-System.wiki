@@ -14,6 +14,7 @@
 Values = clouddev, local -> different profiles in spring. They tell the application where to look for the configuration server
 
 * RMS_APP_DATABASE_PROFILE -> tells RMS which database configuration to use. Database configurations are:
+
 h2: sets the application up to use an in memory h2 database. This is the suggested profile to run, as it is already set up to go and requires no configuration on your teams part. Also this is the default database profile.
 
 postgres: points RMS to an externally hosted PostgreSQL database. This profile requires additional environment variables to be set and is really a lot of overkill for this demo. NOT A RECOMMENDED PROFILE TO RUN THE APPLICATION UNDER.
