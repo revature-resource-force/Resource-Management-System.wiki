@@ -24,7 +24,7 @@ The purpose of this application is to facilitate the rental of various resources
 
 6. under features and functionality select permissions
 
-7. for redirect URL enter http://localhost:4200/loading. Make sure to press add url, and save url
+7. for redirect URL enter `http://localhost:4200/loading`. Make sure to press add url, and save url
 
 8. Under scopes in the drop down select all fields under sign in with slack
 
@@ -36,7 +36,7 @@ The purpose of this application is to facilitate the rental of various resources
 
 12. copy each of those fields and set them as environment variables. The variable names need to be REFORCE_SLACK_APP_ID, REFORCE_SLACK_CLIENT_ID, REFORCE_SLACK_CLIENT_SECRET, REFORCE_SLACK_SIGNING_SECRET, REFORCE_WEBCLIENT_URL
 
-13. REFORCE_WEBCLIENT_URL will be http://localhost:4200 if you are serving the app out of VSCode.
+13. REFORCE_WEBCLIENT_URL will be `http://localhost:4200` if you are serving the app out of VSCode.
 
 14. Next find your local copy of this [file](https://github.com/revature-resource-force/rms-webclient/blob/cloud-dev/src/environments/environment.ts) replace all of the fields with the ones you just obtained from slack. NOTE: this file is located on the cloud-dev branch.
 
