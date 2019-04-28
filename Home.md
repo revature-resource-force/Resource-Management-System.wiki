@@ -14,8 +14,9 @@ The purpose of this application is to facilitate the rental of various resources
 1. `meta git clone https://github.com/1809-Spark-usf/Resource-Management-System.git`
    * This will clone this repo and all the modules as well.
    
-**Environment**
-  A list of required environment variables, and their purpose has its own page here   
+  ## Environment
+  A list of required environment variables, and their purpose has its own page here  
+ 
   ## Startup Order For Micro Services
   Must start the infrastructure microservices first and in this order:
   1. Config
