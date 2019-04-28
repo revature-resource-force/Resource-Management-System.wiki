@@ -1,6 +1,6 @@
 _**Database exists locally and is run on H2 on startup.**_
 * Each microservice runs its own database. 
-* Admins are held on localhost:5000/h2-consle -> microservice needs to be running
+* on the h2 profile, the admin-login-service database management console can be found at localhost:5000/h2-console -> microservice needs to be running
   * Saved Setting and Embedded setting should be saved as Generic H2
   * Driver Class should be org.h2.Driver
   * JDBC URL field enter jdbc:h2:mem:db then press connect
