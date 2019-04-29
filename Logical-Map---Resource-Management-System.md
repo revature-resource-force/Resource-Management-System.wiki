@@ -55,17 +55,17 @@
         * **UserContoller** -> Communicates with the User service allowing for access to the database. The controller selects a method by its mapping
         * **ReservationController** -> Communicates with the reservation service allowing for access to the database. The controller selects a method by its mapping.
       * **DTO's**
-        * GoogleDTO -> Data transfer object for the response from the Google Calendar API, we don't think it does anything
-        * ReservationDTO -> Reservation constructor 
-        * SlackDTO -> Creates data transfer object to communicate with Slack API??
+        * **GoogleDTO** -> Data transfer object for the response from the Google Calendar API, we don't think it does anything
+        * **ReservationDTO** -> Reservation constructor 
+        * **SlackDTO** -> Creates data transfer object to communicate with Slack API??
       * **Enumerations**
-        * Purpose -> interview/panel
-        * Type -> cubicle/office
+        * **Purpose** -> interview/panel
+        * **Type **-> cubicle/office
       * **Exceptions**
-        * Bad request -> 
+        * **Bad request** -> 
         * Not found -> cubicle/office
       * **Feign**
-        * ResourceClient -> Resource DAO with methods to access database object
+        * **ResourceClient** -> Resource DAO with methods to access database object
       * **Models**
         * Building
         * Campus
@@ -74,11 +74,11 @@
         * Resource
         * User
       * **Repositories**
-        * ReservationRepository -> SQL statements to read, list or delete data
-        * UserRepository -> SQL statements to read, list or delete data (Optional?)
+        * **ReservationRepository **-> SQL statements to read, list or delete data
+        * **UserRepository **-> SQL statements to read, list or delete data (Optional?)
       * **Services**
-        * ReservationService -> Perform the SQL statements from repository
-        * UserService -> Perform the SQL statements from repository
+        * **ReservationService **-> Perform the SQL statements from repository
+        * **UserService **-> Perform the SQL statements from repository
   * ### Resource -> Depends on Reservation
       * ResourceController
       * Services
