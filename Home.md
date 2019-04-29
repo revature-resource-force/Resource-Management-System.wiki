@@ -44,7 +44,7 @@ The purpose of this application is to facilitate the rental of various resources
 
    
   ## Environment
-  A list of required environment variables and their purpose has its own page, Environment Variables  
+  A list of required environment variables and their purpose has its own page, [Enviornment Variables](https://github.com/revature-resource-force/Resource-Management-System/wiki/Enviornment-Variables)
  
   ## Startup Order For Micro Services
   Must start the infrastructure microservices first and in this order:
