@@ -46,10 +46,10 @@
 
   * ### Reminder -> Depends on ConfigServer
     * EmailReminderController
-      * newReminder -> Gets the ReservationEmail Object from the Email microservice, sets thre reminder date by subtracting an hour or 24 hours to the object. Then sends the new object to the repository service to be saved in the database.
-      * updateReminder -> Gets the ReservationEmail Object from the Email microservice. Then update an entity with the same id.
-      * deleteReminder -> Gets the ReservationEmail Object from the Email microservice, sets the reminder date by subtracting an hour or 24 hour to the object. Then sends the new object to the repository service to be deleted from the database.
-      * setReminder -> Gets the ReservationEmail Object from the Email microservice, sets the reminder date by subtracting an hour or 24 hours to the object. Then sends the new object to the repository service to be saved in the database.
+      * **newReminder** -> Gets the ReservationEmail Object from the Email microservice, sets thre reminder date by subtracting an hour or 24 hours to the object. Then sends the new object to the repository service to be saved in the database.
+      * **updateReminder** -> Gets the ReservationEmail Object from the Email microservice. Then update an entity with the same id.
+      * **deleteReminder** -> Gets the ReservationEmail Object from the Email microservice, sets the reminder date by subtracting an hour or 24 hour to the object. Then sends the new object to the repository service to be deleted from the database.
+      * **setReminder** -> Gets the ReservationEmail Object from the Email microservice, sets the reminder date by subtracting an hour or 24 hours to the object. Then sends the new object to the repository service to be saved in the database.
   * ### Reservation -> Not Dependent
       * UserContoller
       * ReservationController
