@@ -10,6 +10,12 @@
 
 * REFORCE_WEBCLIENT_URL -> Is the redirect url for the error page on the website
 
+* REFORCE_AWS_KEY -> For access to AWS accounts SES
+
+* REFORCE_AWS_SECRET -> For access to AWS accounts SES
+
+* REFORCE_AWS_SENDER -> Email sender for AWS SES, 
+
 * RMS_APP_PROFILE -> Controls where the application looks for the database. 
 Values = clouddev, local -> different profiles in spring. They tell the application where to look for the configuration server
 
@@ -17,7 +23,8 @@ Values = clouddev, local -> different profiles in spring. They tell the applicat
 
 * h2: sets the application up to use an in memory h2 database. This is the suggested profile to run, as it is already set up to go and requires no configuration on your teams part. Also this is the default database profile.
 
-* postgres: points RMS to an externally hosted PostgreSQL database. This profile requires additional environment variables to be set and is really a lot of overkill for this demo. NOT A RECOMMENDED PROFILE TO RUN THE APPLICATION UNDER.
+* postgres: points RMS to an externally hosted PostgreSQL database. This profile requires additional environment variables 
+to be set and is really a lot of overkill for this demo. NOT A RECOMMENDED PROFILE TO RUN THE APPLICATION UNDER.
 
 the postgres profile requires these environment variables to be set for each microservice that you are running:
 * RMS_[MICROSERVICE NAME IN ALL CAPS]_DB_URL
