@@ -51,8 +51,8 @@
       * **deleteReminder** -> Gets the ReservationEmail Object from the Email microservice, sets the reminder date by subtracting an hour or 24 hour to the object. Then sends the new object to the repository service to be deleted from the database.
       * **setReminder** -> Gets the ReservationEmail Object from the Email microservice, sets the reminder date by subtracting an hour or 24 hours to the object. Then sends the new object to the repository service to be saved in the database.
   * ### Reservation -> Not Dependent
-      * UserContoller
-      * ReservationController
+      * **UserContoller** -> Communicates with the User service allowing for access to the database. The controller selects a method by its mapping
+      * **ReservationController** -> Communicates with the reservation service allowing for access to the database. The controller selects a method by its mapping.
   * ### Resource -> Depends on Reservation
       * ResourceController
       * Services
