@@ -60,10 +60,10 @@
         * **SlackDTO** -> Creates data transfer object to communicate with Slack API??
       * **Enumerations**
         * **Purpose** -> interview/panel
-        * **Type **-> cubicle/office
+        * **Type** -> cubicle/office
       * **Exceptions**
         * **Bad request** -> 
-        * Not found -> cubicle/office
+        * **Not found** -> cubicle/office
       * **Feign**
         * **ResourceClient** -> Resource DAO with methods to access database object
       * **Models**
@@ -74,11 +74,11 @@
         * Resource
         * User
       * **Repositories**
-        * **ReservationRepository **-> SQL statements to read, list or delete data
-        * **UserRepository **-> SQL statements to read, list or delete data (Optional?)
+        * **ReservationRepository** -> SQL statements to read, list or delete data
+        * **UserRepository** -> SQL statements to read, list or delete data (Optional?)
       * **Services**
-        * **ReservationService **-> Perform the SQL statements from repository
-        * **UserService **-> Perform the SQL statements from repository
+        * **ReservationService** -> Perform the SQL statements from repository
+        * **UserService** -> Perform the SQL statements from repository
   * ### Resource -> Depends on Reservation
       * ResourceController
       * Services
