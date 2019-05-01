@@ -13,6 +13,7 @@ The purpose of this application is to facilitate the rental of various resources
 **Installation**
 1. `meta git clone https://github.com/1809-Spark-usf/Resource-Management-System.git`
    * This will clone this repo and all the modules as well.
+   ** This will not clone all repositories.
 
 2. you will need to register the application with your teams slack channel. First go to [here](https://api.slack.com/)
 
