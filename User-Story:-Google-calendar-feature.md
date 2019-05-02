@@ -7,11 +7,10 @@ As a user I can see my reservations in my google calendar.
 3. All past reservations should appear in a users google calendar
 
 ## Blockers
-1. unsure of how to write integration tests to see if the feature works
+1. unsure of how to write integration tests to see if the feature works (technical)
 ## Out of Scope
 TODO
 
 ## Acceptance Criteria
-* Unit test cases should be 80+% coverage
-* Integration test coverage should be 70+% coverage
 * As a User, I should see all of my reservations when I look at my google calendar
+* As a User, I shouldn't see any other users reservations on my google calendar
