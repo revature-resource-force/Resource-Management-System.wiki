@@ -8,7 +8,7 @@
 2. Based on the reminder time setting, an user should get notification.
 
 ## Blockers
-* Need AWS Credentials to configure SES
+* Need AWS Credentials to configure SES (technical)
 
 ## Out of Scope
 * todo
