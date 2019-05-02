@@ -1,5 +1,5 @@
 List all the User Stories Link
 
 1. US - 11 - As a user I want to receive email notifications after scheduling a reservation, and an email reminder before upcoming reservations [link](https://github.com/revature-resource-force/Resource-Management-System/wiki/User-Story-:-Email-notification-for-Scheduling-Reservation) [ In Progress ]
-2. US - 10 - As a user I can see my reservations in my google calendar [link]()
+2. US - 10 - As a user I can see my reservations in my google calendar [link](https://github.com/revature-resource-force/Resource-Management-System/wiki/User-Story:-Google-calendar-feature)
 3. 
