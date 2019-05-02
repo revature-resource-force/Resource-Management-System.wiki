@@ -7,7 +7,7 @@ As a user I can see my reservations in my google calendar.
 3. All past reservations should appear in a users google calendar
 
 ## Blockers
-
+1. we need to have access to a users personal gmail account
 ## Out of Scope
 TODO
 
