@@ -14,6 +14,5 @@
 * todo
 
 ## Acceptance Criteria.
-* Unit test cases should be 80+%
-* Integration testing should be written
 * As a User, I should get mail after I schedule a reservation
+* As a User, I should get mail after I reschedule a reservation
