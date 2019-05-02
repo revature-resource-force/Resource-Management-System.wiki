@@ -12,4 +12,4 @@ List all the User Stories Link
 
 6. US - 6 - As an admin i can reschedule a reservation [link](https://github.com/revature-resource-force/Resource-Management-System/wiki/User-Story:-Admin-Update-Reservation)
 
-7. As an admin I can see all reservations [link](https://github.com/revature-resource-force/Resource-Management-System/wiki/User-Story:-admin-can-see-all-reservations)
+7. US - 7 - As an admin I can see all reservations [link](https://github.com/revature-resource-force/Resource-Management-System/wiki/User-Story:-admin-can-see-all-reservations)
