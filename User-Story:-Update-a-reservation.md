@@ -21,5 +21,6 @@ TODO
 ## Acceptance Criteria
 * As a User, I should be able to update my own reservations
 * As a User, when I update a reservation the new information should show up in my reservation list
+* As a User, when I modify a reservation the reservation should be updated in my google calendar
 
 
