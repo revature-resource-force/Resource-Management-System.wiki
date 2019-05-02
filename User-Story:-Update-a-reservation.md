@@ -19,8 +19,7 @@ TBD
 TODO
 
 ## Acceptance Criteria
-* Unit test cases should be 80+%
-* Integration testing should be written
 * As a User, I should be able to update my own reservations
+* As a User, when I update a reservation the new information should show up in my reservation list
 
 
