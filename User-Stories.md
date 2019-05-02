@@ -11,3 +11,5 @@ List all the User Stories Link
 5. US - 12 - As an admin I can login securly [link](https://github.com/revature-resource-force/Resource-Management-System/wiki/User-Story:-Secure-Admin-Login)
 
 6. US - 6 - As an admin i can reschedule a reservation [link](https://github.com/revature-resource-force/Resource-Management-System/wiki/User-Story:-Admin-Update-Reservation)
+
+7. As an admin I can see all reservations [link](https://github.com/revature-resource-force/Resource-Management-System/wiki/User-Story:-admin-can-see-all-reservations)
