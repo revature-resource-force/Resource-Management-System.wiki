@@ -6,6 +6,6 @@ List all the User Stories Link
 
 3. US - 9 - As a user I can update my reservations [link](https://github.com/revature-resource-force/Resource-Management-System/wiki/User-Story:-Update-a-reservation) [ In Progress ]
 
-4. US - 8 - As an admin I can cancel a reservation [link](https://github.com/revature-resource-force/Resource-Management-System/wiki/User-Story:-Admin-Cancel-Reservation)
+4. US - 8 - As an admin I can cancel a reservation [link](https://github.com/revature-resource-force/Resource-Management-System/wiki/User-Story:-Admin-Cancel-Reservation) [ In Progress ]
 
 5. 
