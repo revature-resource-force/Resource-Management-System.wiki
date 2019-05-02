@@ -11,7 +11,7 @@ As a user I can see my reservations in my google calendar.
 ## Out of Scope
 TODO
 
-##Acceptance Criteria
+## Acceptance Criteria
 * Unit test cases should be 80+%
 * Integration test coverage should be 70+%
 * As a User, I should see all of my reservations when I look at my google calendar
