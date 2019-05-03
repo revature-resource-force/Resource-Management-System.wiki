@@ -35,7 +35,7 @@ The purpose of this application is to facilitate the rental of various resources
 
 11. Under the app credentials tab you'll see: App ID, Client ID, and Client Secret
 
-12. copy each of those fields and set them as environment variables. The variable names need to be REFORCE_SLACK_APP_ID, REFORCE_SLACK_CLIENT_ID, REFORCE_SLACK_CLIENT_SECRET, REFORCE_SLACK_SIGNING_SECRET, REFORCE_WEBCLIENT_URL
+12. copy each of those fields and set them as environment variables. The variable names need to be REFORCE_SLACK_APP_ID, REFORCE_SLACK_CLIENT_ID, REFORCE_SLACK_CLIENT_SECRET, REFORCE_SLACK_SIGNING_SECRET, REFORCE_WEBCLIENT_URL. YOU NEED TO LOGOUT AND LOG BACK IN AGAIN FOR THESE VARIABLES TO BE SET IN WINDOWS
 
 13. REFORCE_WEBCLIENT_URL will be `http://localhost:4200` if you are serving the app out of VSCode.
 
