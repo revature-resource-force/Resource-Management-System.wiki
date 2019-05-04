@@ -15,7 +15,7 @@ As an admin I can cancel a reservation
 TBD
 
 ## Out of Scope
-TODO
+* When an admin cancels a reservation, the admin is able to do so, but on the calendar the reservation shows still. 
 
 ## Acceptance criteria
 * As an admin I can cancel a reservation and that reservation should no longer appear in the list of scheduled reservations.
