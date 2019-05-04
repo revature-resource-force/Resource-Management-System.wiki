@@ -1,7 +1,7 @@
 **Required Variables**
-*SECRET_KEY: the encryption key for the admin-login-service json web token generator
+* SECRET_KEY: the encryption key for the admin-login-service json web token generator
 
-*KEY_EXPIRATION_TIME: the time in milliseconds for how long a json web token given out by admin login service is valid
+* KEY_EXPIRATION_TIME: the time in milliseconds for how long a json web token given out by admin login service is valid
 
 * REFORCE_SLACK_APP_ID -> the id that slack gives you to register RMS with your teams slack workspace
 
