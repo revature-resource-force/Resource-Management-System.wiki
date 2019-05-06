@@ -13,3 +13,5 @@ TODO
 * REMEMBER WHEN YOU SET ENVIRONMENT VARIABLES IN WINDOWS YOU MUST LOGOUT AND LOG BACK IN IN ORDER FOR THE VALUES TO TAKE EFFECT!
 
 * The git meta clone does not work!
+
+* Iteration 4 tried to do scrum the right way. We included user stories here in the wiki as an example for the next iteration. They really helped us set clear goals for all the different teams
