@@ -11,3 +11,5 @@ TODO
 * The admin-login-service is not terribly well documented with java docs (forgive me) and to be honest most of the other services are the same.
 
 * REMEMBER WHEN YOU SET ENVIRONMENT VARIABLES IN WINDOWS YOU MUST LOGOUT AND LOG BACK IN IN ORDER FOR THE VALUES TO TAKE EFFECT!
+
+* The git meta clone does not work!
