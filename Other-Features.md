@@ -14,8 +14,7 @@ The DTO is used to transfer information about which buildings or campuses to inc
 The layout should only show the menu if all the links can't fit on the top bar. It goes into list-mode even on tablet-sized screens, however.
 
 #### app.Component.ts:
-Upon initial loading, it checks if there is a token in local storage. If so, it will stop the routes from loading while it sends a request to the server to confirm the token and display "loading".
-If there is no token, the routes are displayed as usual.
+Upon initial loading, it checks if there is a token in local storage. If so, it will stop the routes from loading while it sends a request to the server to confirm the token and display "loading". Note that iteration 3 implemented their own versions of web tokens which is just a random number between 1 and 10,000. If there is no token, the routes are displayed as usual.
 
 It would look better if there was a progress bar or spinner, but we didn't have the time to get that running.
 
