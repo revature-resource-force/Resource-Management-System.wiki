@@ -1,3 +1,5 @@
+Setup:
+
 * Register a Google Dev account.
 * Create a Google developer project.
 * Enable the Google API library in Dev Account.
