@@ -21,8 +21,8 @@ depends on: Config, Discovery, Gateway
 
 ## Configuration
 depends on: Config, Discovery, Gateway
-* configuration file path /revature-resource-force/rms-config/src/main/resources/config/discovery-h2.yml
-* notes:
+* configuration file path /revature-resource-force/rms-config-files
+* [Configuration files link](https://github.com/revature-resource-force/rms-config-files)
 
 ## Email
 depends on: Config, Discovery, Gateway
