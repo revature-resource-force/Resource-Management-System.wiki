@@ -13,10 +13,9 @@
    * { "Template": {
    *   "TemplateName": "ConfirmRegistrationTemplate",
    *   "SubjectPart": "Revature Appointment Update",
-   *   "HtmlPart": "<p>Your appointment with Revature has been updated. It is currently scheduled from <b>{{startTime}}</b> to <b>{{endTime}}</b> atbuilding <b>{{buildingName}}</b>.</p>",
+   *   "HtmlPart": "Your appointment with Revature has been updated. It is currently scheduled from {{startTime}} to {{endTime}} atbuilding {{buildingName}}",
    *   "TextPart": "Your appointment with Revature has been updated. It is currently scheduled from {{startTime}} to {{endTime}} at building {{buildingName}}."
-   * }
-   * }
+   * }}
 
 * You need to create at least 5 of these templates, which should be called “ConfirmRegistrationTemplate”, “FormattedCancellationTemplate”, “ReminderTemplate”, “RevatureStyleConfirm”, and “UpdateTemplate”. To create each template, first download the AWS Command Line Interface (https://aws.amazon.com/cli/) and then run the following command in it, using the name of each template:
    * aws ses create-template --cli-input-json file://ConfirmRegistrationTemplate.json
@@ -24,7 +23,7 @@
 * These templates will become visible in your SES account, under “Email Templates” inside the Email Sending menu. Note that these templates should also be specified inside the email-local.yml file, which is located in rms-config/src/main/resources/config/email-local.yml.
 
 * To send a message, you can use Postman and specify the “localhost:4300/sendconfirmation” port, for example. You can also do it throughAngular. The message should be a JSON message with the following body format:
-   * "email" : "email_address@gmail.com",
+   * "email" : "example_email_address@gmail.com",
    * "startTime" : "2012-04-23T18:25:43.511Z",
    * "endTime" : "2020-04-23T18:25:43.511Z",
    * "buildingName" : "test",
