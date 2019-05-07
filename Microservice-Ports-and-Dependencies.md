@@ -35,7 +35,7 @@ depends on: Config, Discovery, Gateway, Reservation
 * [rms-resource-service link](https://github.com/revature-resource-force/rms-resource-service/tree/cloud-dev)
 
 ## Email
-depends on: Config, Discovery, Gateway
-* configuration file path /revature-resource-force/rms-config/src/main/resources/config/discovery-h2.yml
-* notes:
-
+depends on: Config, Discovery, Gateway, Reservation, Resource
+* configuration file path /revature-resource-force/rms-email-service/blob/cloud-dev/src/main/resources/bootstrap.yml
+* note: this may be the configuration file associated with the cloud dev branch
+* [rms-email-service link](https://github.com/revature-resource-force/rms-email-service/tree/cloud-dev)
