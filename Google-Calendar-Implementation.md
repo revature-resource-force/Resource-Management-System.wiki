@@ -7,7 +7,8 @@
 
 ## Use:
 In order to use the Google Calendar API in Java, it is necessary to have these maven dependencies included within the pom.xml file.
-`<!-- https://mvnrepository.com/artifact/com.google.api-client/google-api-client -->
+`
+<!-- https://mvnrepository.com/artifact/com.google.api-client/google-api-client -->
 		<dependency>
 			<groupId>com.google.api-client</groupId>
 			<artifactId>google-api-client</artifactId>
@@ -25,7 +26,8 @@ In order to use the Google Calendar API in Java, it is necessary to have these m
 			<groupId>com.google.oauth-client</groupId>
 			<artifactId>google-oauth-client-jetty</artifactId>
 			<version>1.23.0</version>
-		</dependency>`
+		</dependency>
+`
 
 * In order to implement the Google Calendar API, it is necessary for us to utilize the credentials of the Google account that is the hub of the Calendar. First establish the application name, JSON factory, tokens directory path, scopes of the calendar permission, and the credentials file path. 
 * Next is the creation of the authorized credential object that builds the code flow and triggers the authorization request using HTTP.
