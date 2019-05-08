@@ -7,14 +7,14 @@
 
 ## Use:
 In order to use the Google Calendar API in Java, it is necessary to have these maven dependencies included within the pom.xml file.
-`		<!-- https://mvnrepository.com/artifact/com.google.api-client/google-api-client -->
-		<dependency>
-			<groupId>com.google.api-client</groupId>
-			<artifactId>google-api-client</artifactId>
-			<version>1.23.0</version>
-		</dependency>
+`<!-- https://mvnrepository.com/artifact/com.google.api-client/google-api-client -->
+<dependency>
+	<groupId>com.google.api-client</groupId>
+	<artifactId>google-api-client</artifactId>
+	<version>1.23.0</version>
+</dependency>
 
-		<dependency>
+<dependency>
 			<groupId>com.google.apis</groupId>
 			<artifactId>google-api-services-calendar</artifactId>
 			<version>v3-rev305-1.23.0</version>
